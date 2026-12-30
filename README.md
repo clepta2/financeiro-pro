@@ -1,6 +1,6 @@
 # financeiro-pro
 
-Calculadora financeira que trabalha só com os números informados na chamada: juros simples e compostos, parcelamento Price e SAC com tabela de amortização, desconto, margem e markup com preço sugerido, ponto de equilíbrio, DRE simples e formatação em BRL. Não busca taxa de mercado, não é cotação e não recomenda crédito ou investimento.
+Calculadora financeira que trabalha só com os números informados na chamada: juros simples e compostos, parcelamento Price e SAC com tabela de amortização, desconto, margem e markup com preço sugerido, ponto de equilíbrio, DRE e formatação em BRL, tudo calculado a partir dos valores informados na chamada.
 
 Base: `https://financeiro-pro-api.diffstore264.workers.dev`
 
