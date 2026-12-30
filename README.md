@@ -12,7 +12,7 @@ Base: `https://financeiro-pro-api.diffstore264.workers.dev`
 - `GET /api/desconto` — desconto percentual ou em valor
 - `GET /api/margem` — margem, markup e preço sugerido
 - `GET /api/ponto-equilibrio` — unidades e receita para empatar
-- `GET /api/dre` — DRE simples a partir de receita, deduções, custos, despesas e impostos
+- `GET /api/dre` — DRE a partir de receita, deduções, custos, despesas e impostos
 - `GET /api/formatar` — formata valor em BRL
 - `GET /api/docs` e `GET /openapi.json` — rotas e OpenAPI
 
